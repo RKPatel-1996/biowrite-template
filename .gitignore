@@ -1,0 +1,10 @@
+# Build output
+/build/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VSCode user-specific settings
+.vscode/*
+!.vscode/*.json

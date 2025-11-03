@@ -1,0 +1,5 @@
+{
+  "PandocCiter.CitationFormat": ["title", "author", "year", "key"],
+  "PandocCiter.DefaultBibs": ["references.bib"],
+  "PandocCiter.ViewType": "browser"
+}

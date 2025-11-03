@@ -1,0 +1,29 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build: Elsevier PDF",
+      "type": "shell",
+      "command": "pandoc manuscript.md --pdf-engine=xelatex --natbib -o ./build/elsevier-submission.pdf",
+      "group": "build"
+    },
+    {
+      "label": "Build: Springer PDF",
+      "type": "shell",
+      "command": "pandoc manuscript.md --pdf-engine=xelatex --natbib -o ./build/springer-submission.pdf",
+      "group": "build"
+    },
+    {
+      "label": "Build: Custom DOCX (for Review)",
+      "type": "shell",
+      "command": "pandoc manuscript.md --bibliography=references.bib --citeproc --reference-doc=./templates/template.docx -o ./build/custom-review.docx",
+      "group": "build"
+    },
+    {
+      "label": "Build: Custom PDF (Default)",
+      "type": "shell",
+      "command": "pandoc manuscript.md --pdf-engine=xelatex --natbib -o ./build/custom-manuscript.pdf",
+      "group": "build"
+    }
+  ]
+}
